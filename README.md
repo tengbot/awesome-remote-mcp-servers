@@ -1220,6 +1220,11 @@ See MindPal agents use other hosted MCP servers:
 - **Offers:** Set up TikTok LIVE overlays for OBS and TikTok LIVE Studio: create and edit scenes (gift alerts, goals, battle effects, chat games), put a scene on stream, send test alerts, edit the link-in-bio page, and read past LIVE, gift and battle stats
 - **Access:** Server available at `https://api.overtok.live/mcp` (Streamable HTTP) with OAuth sign-in to an Overtok account; paid, with a 7-day free trial and no card. Also in the official MCP Registry as `live.overtok/overtok`
 
+#### [NENE Video Remote MCP](https://nene.video/can-claude-make-videos)
+
+- **Offers:** Generate 60fps HTML/CSS/JS motion snippets (charts, counters, flowcharts, UI demos, kinetic text), build 4–6 shot SaaS launch storyboards, parse VIDEO.md shotlists, and run free preview renders (3/hr per IP)
+- **Access:** Streamable HTTP endpoint `https://mcp.nene.video/mcp` with zero auth (no API key, no OAuth, 5 read-only tools). MCP tools are $0 free; optional watermark-free exports use one-time credit packs from $9.90 (150 cr, zero subscriptions). Listed in the official MCP Registry as `io.github.tengbot/nene-video-mcp`
+
 ### Payments & Commerce
 
 #### [PayPal MCP](https://developer.paypal.com/tools/mcp-server/)
